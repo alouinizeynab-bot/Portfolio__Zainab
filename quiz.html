@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Quiz | Zainab Alouini</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script type="text/javascript" src="js/script.js"></script>
+
+</head>
+
+<body class="page-quiz" onload="initialiserQuiz()">
+
+
+    <!-- Menu de navigation -->
+
+    <header>
+
+        <div class="conteneur">
+
+            <div class="identite">
+
+                <p class="marque">
+                    <a href="index.html">
+                        <strong class="monogramme">ZA.</strong>
+                        Zainab Alouini
+                    </a>
+                </p>
+
+                
+
+            </div>
+
+            <nav>
+
+                <div class="nav-groupe">
+
+                    <p class="nav-titre">Mon profil</p>
+
+                    <a class="nav-lien" href="index.html">Accueil</a>
+                    <a class="nav-lien" href="parcours.html">Parcours</a>
+                    <a class="nav-lien" href="competences.html">Compétences</a>
+
+                </div>
+
+                <div class="nav-groupe nav-activites">
+
+                    <p class="nav-titre">Mes activités</p>
+
+                    <a class="nav-lien" href="experiences.html">Expériences</a>
+                    <a class="nav-lien" href="evenements.html">Événements</a>
+                    <a class="nav-lien" href="projets.html">Matières &amp; projets</a>
+                    <a class="nav-lien" href="passions.html">Passions</a>
+
+                </div>
+
+                <div class="nav-groupe">
+
+                    <p class="nav-titre">Échanger</p>
+
+                    <a class="actif" href="quiz.html">Quiz</a>
+                    <a class="nav-lien" href="contact.html">Contact</a>
+                    <a class="nav-lien" href="iit.html">IIT</a>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Contenu principal -->
+
+    <div class="conteneur contenu">
+
+
+        <!-- Présentation du quiz -->
+
+        <section class="entete-page">
+
+            <h1>Quel est votre niveau en Web<span class="accent">?</span></h1>
+
+            <p class="introduction">
+                Une seule bonne réponse par question.
+            </p>
+
+        </section>
+
+
+        <!-- Questionnaire -->
+
+        <section class="carte quiz-carte" id="carte-quiz">
+
+
+            <!-- Barre de progression -->
+
+            <div class="quiz-progression">
+
+                <div class="quiz-indicateurs">
+
+                    <p id="numero-question" class="categorie">
+                        Question 1 / 12
+                    </p>
+
+                    <p id="progression-texte">
+                        0 / 12 réponses
+                    </p>
+
+                </div>
+
+                <div class="barre-progression">
+                    <div id="barre-reponses"></div>
+                </div>
+
+            </div>
+
+
+            <!-- Formulaire du quiz -->
+
+            <form id="quiz">
+
+
+                <!-- Question 1 -->
+
+                <fieldset class="question" id="question1">
+
+                    <legend>
+                        1. Quel langage organise le contenu d’une page Web ?
+                    </legend>
+
+                    <p>
+                        <label for="q1a">
+                            <input type="radio" name="q1" id="q1a" value="1"
+                                   onclick="actualiserProgression()" />
+                            CSS
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q1b">
+                            <input type="radio" name="q1" id="q1b" value="2"
+                                   onclick="actualiserProgression()" />
+                            HTML
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q1c">
+                            <input type="radio" name="q1" id="q1c" value="3"
+                                   onclick="actualiserProgression()" />
+                            JavaScript
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 2 -->
+
+                <fieldset class="question" id="question2">
+
+                    <legend>
+                        2. Quelle instruction indique un document HTML5 ?
+                    </legend>
+
+                    <p>
+                        <label for="q2a">
+                            <input type="radio" name="q2" id="q2a" value="1"
+                                   onclick="actualiserProgression()" />
+                            &lt;!DOCTYPE html&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q2b">
+                            <input type="radio" name="q2" id="q2b" value="2"
+                                   onclick="actualiserProgression()" />
+                            &lt;meta&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q2c">
+                            <input type="radio" name="q2" id="q2c" value="3"
+                                   onclick="actualiserProgression()" />
+                            &lt;title&gt;
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 3 -->
+
+                <fieldset class="question" id="question3">
+
+                    <legend>
+                        3. Quelle balise représente le menu de navigation ?
+                    </legend>
+
+                    <p>
+                        <label for="q3a">
+                            <input type="radio" name="q3" id="q3a" value="1"
+                                   onclick="actualiserProgression()" />
+                            &lt;footer&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q3b">
+                            <input type="radio" name="q3" id="q3b" value="2"
+                                   onclick="actualiserProgression()" />
+                            &lt;article&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q3c">
+                            <input type="radio" name="q3" id="q3c" value="3"
+                                   onclick="actualiserProgression()" />
+                            &lt;nav&gt;
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 4 -->
+
+                <fieldset class="question" id="question4">
+
+                    <legend>
+                        4. Quel attribut indique le chemin d’une image ?
+                    </legend>
+
+                    <p>
+                        <label for="q4a">
+                            <input type="radio" name="q4" id="q4a" value="1"
+                                   onclick="actualiserProgression()" />
+                            href
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q4b">
+                            <input type="radio" name="q4" id="q4b" value="2"
+                                   onclick="actualiserProgression()" />
+                            src
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q4c">
+                            <input type="radio" name="q4" id="q4c" value="3"
+                                   onclick="actualiserProgression()" />
+                            alt
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 5 -->
+
+                <fieldset class="question" id="question5">
+
+                    <legend>
+                        5. Quelle balise crée une liste numérotée ?
+                    </legend>
+
+                    <p>
+                        <label for="q5a">
+                            <input type="radio" name="q5" id="q5a" value="1"
+                                   onclick="actualiserProgression()" />
+                            &lt;ol&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q5b">
+                            <input type="radio" name="q5" id="q5b" value="2"
+                                   onclick="actualiserProgression()" />
+                            &lt;ul&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q5c">
+                            <input type="radio" name="q5" id="q5c" value="3"
+                                   onclick="actualiserProgression()" />
+                            &lt;li&gt;
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 6 -->
+
+                <fieldset class="question" id="question6">
+
+                    <legend>
+                        6. Quelle balise indique l’importance d’un texte
+                        et l’affiche en gras par défaut ?
+                    </legend>
+
+                    <p>
+                        <label for="q6a">
+                            <input type="radio" name="q6" id="q6a" value="1"
+                                   onclick="actualiserProgression()" />
+                            &lt;em&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q6b">
+                            <input type="radio" name="q6" id="q6b" value="2"
+                                   onclick="actualiserProgression()" />
+                            &lt;mark&gt;
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q6c">
+                            <input type="radio" name="q6" id="q6c" value="3"
+                                   onclick="actualiserProgression()" />
+                            &lt;strong&gt;
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 7 -->
+
+                <fieldset class="question" id="question7">
+
+                    <legend>
+                        7. Quel langage s’occupe de la présentation visuelle ?
+                    </legend>
+
+                    <p>
+                        <label for="q7a">
+                            <input type="radio" name="q7" id="q7a" value="1"
+                                   onclick="actualiserProgression()" />
+                            HTML
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q7b">
+                            <input type="radio" name="q7" id="q7b" value="2"
+                                   onclick="actualiserProgression()" />
+                            CSS
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q7c">
+                            <input type="radio" name="q7" id="q7c" value="3"
+                                   onclick="actualiserProgression()" />
+                            JavaScript
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 8 -->
+
+                <fieldset class="question" id="question8">
+
+                    <legend>
+                        8. Quel sélecteur CSS cible une classe nommée carte ?
+                    </legend>
+
+                    <p>
+                        <label for="q8a">
+                            <input type="radio" name="q8" id="q8a" value="1"
+                                   onclick="actualiserProgression()" />
+                            .carte
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q8b">
+                            <input type="radio" name="q8" id="q8b" value="2"
+                                   onclick="actualiserProgression()" />
+                            #carte
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q8c">
+                            <input type="radio" name="q8" id="q8c" value="3"
+                                   onclick="actualiserProgression()" />
+                            carte
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 9 -->
+
+                <fieldset class="question" id="question9">
+
+                    <legend>
+                        9. Quelle propriété CSS change la couleur du texte ?
+                    </legend>
+
+                    <p>
+                        <label for="q9a">
+                            <input type="radio" name="q9" id="q9a" value="1"
+                                   onclick="actualiserProgression()" />
+                            background-color
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q9b">
+                            <input type="radio" name="q9" id="q9b" value="2"
+                                   onclick="actualiserProgression()" />
+                            font-size
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q9c">
+                            <input type="radio" name="q9" id="q9c" value="3"
+                                   onclick="actualiserProgression()" />
+                            color
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 10 -->
+
+                <fieldset class="question" id="question10">
+
+                    <legend>
+                        10. Quelle propriété CSS ajoute de l’espace
+                        à l’intérieur d’un bloc ?
+                    </legend>
+
+                    <p>
+                        <label for="q10a">
+                            <input type="radio" name="q10" id="q10a" value="1"
+                                   onclick="actualiserProgression()" />
+                            padding
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q10b">
+                            <input type="radio" name="q10" id="q10b" value="2"
+                                   onclick="actualiserProgression()" />
+                            margin
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q10c">
+                            <input type="radio" name="q10" id="q10c" value="3"
+                                   onclick="actualiserProgression()" />
+                            width
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 11 -->
+
+                <fieldset class="question" id="question11">
+
+                    <legend>
+                        11. Quelle méthode JavaScript recherche
+                        un élément par son id ?
+                    </legend>
+
+                    <p>
+                        <label for="q11a">
+                            <input type="radio" name="q11" id="q11a" value="1"
+                                   onclick="actualiserProgression()" />
+                            alert()
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q11b">
+                            <input type="radio" name="q11" id="q11b" value="2"
+                                   onclick="actualiserProgression()" />
+                            document.getElementById()
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q11c">
+                            <input type="radio" name="q11" id="q11c" value="3"
+                                   onclick="actualiserProgression()" />
+                            document.write()
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Question 12 -->
+
+                <fieldset class="question" id="question12">
+
+                    <legend>
+                        12. Quelle propriété indique si un bouton radio
+                        est sélectionné ?
+                    </legend>
+
+                    <p>
+                        <label for="q12a">
+                            <input type="radio" name="q12" id="q12a" value="1"
+                                   onclick="actualiserProgression()" />
+                            value
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q12b">
+                            <input type="radio" name="q12" id="q12b" value="2"
+                                   onclick="actualiserProgression()" />
+                            textContent
+                        </label>
+                    </p>
+
+                    <p>
+                        <label for="q12c">
+                            <input type="radio" name="q12" id="q12c" value="3"
+                                   onclick="actualiserProgression()" />
+                            checked
+                        </label>
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Boutons de navigation -->
+
+                <p class="actions quiz-navigation">
+
+                    <input type="button"
+                           id="precedent"
+                           class="controle"
+                           value="← Précédente"
+                           onclick="questionPrecedente()" />
+
+                    <input type="button"
+                           id="suivant"
+                           class="quiz-action-principale"
+                           value="Suivante →"
+                           onclick="questionSuivante()" />
+
+                    <input type="button"
+                           id="terminer"
+                           class="quiz-action-principale"
+                           value="Voir mon résultat"
+                           onclick="corrigerQuiz()" />
+
+                    <input type="reset"
+                           class="controle"
+                           value="Recommencer"
+                           onclick="effacerQuiz()" />
+
+                </p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Résultat du quiz -->
+
+        <section class="section-espace carte quiz-resultat"
+                 id="resultat-quiz">
+
+            <p class="sur-titre">Votre résultat</p>
+
+            <h2 id="message-score">Votre score</h2>
+
+            <p id="note">
+                Répondez au quiz puis cliquez sur Voir mon résultat.
+                Une question sans réponse vaut 0 point.
+            </p>
+
+
+            <!-- Boutons du résultat -->
+
+            <p class="actions">
+
+                <input type="button"
+                       class="quiz-action-principale"
+                       value="Modifier mes réponses"
+                       onclick="modifierQuiz()" />
+
+                <input type="button"
+                       class="controle"
+                       value="Recommencer le quiz"
+                       onclick="recommencerQuiz()" />
+
+            </p>
+
+
+            <!-- Correction détaillée générée par JavaScript -->
+
+            <div id="correction"></div>
+
+        </section>
+
+    </div>
+
+
+    <!-- Pied de page -->
+
+    <footer>
+
+        <div class="conteneur">
+
+            <p>
+                © Zainab Alouini · Portfolio académique · 2026–2027
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Matières et projets | Zainab Alouini</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script type="text/javascript" src="js/script.js"></script>
+
+</head>
+
+<body class="projets">
+
+
+    <!-- Menu de navigation -->
+
+    <header>
+
+        <div class="conteneur">
+
+            <div class="identite">
+
+                <p class="marque">
+                    <a href="index.html">
+                        <strong class="monogramme">ZA.</strong>
+                        Zainab Alouini
+                    </a>
+                </p>
+
+            </div>
+
+            <nav>
+
+                <div class="nav-groupe">
+
+                    <p class="nav-titre">Mon profil</p>
+
+                    <a class="nav-lien" href="index.html">Accueil</a>
+                    <a class="nav-lien" href="parcours.html">Parcours</a>
+                    <a class="nav-lien" href="competences.html">Compétences</a>
+
+                </div>
+
+                <div class="nav-groupe nav-activites">
+
+                    <p class="nav-titre">Mes activités</p>
+
+                    <a class="nav-lien" href="experiences.html">Expériences</a>
+                    <a class="nav-lien" href="evenements.html">Événements</a>
+                    <a class="actif" href="projets.html">Matières &amp; projets</a>
+                    <a class="nav-lien" href="passions.html">Passions</a>
+
+                </div>
+
+                <div class="nav-groupe">
+
+                    <p class="nav-titre">Échanger</p>
+
+                    <a class="nav-lien" href="quiz.html">Quiz</a>
+                    <a class="nav-lien" href="contact.html">Contact</a>
+                    <a class="nav-lien" href="iit.html">IIT</a>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Contenu principal -->
+
+    <div class="conteneur contenu">
+
+
+        <!-- Titre de la page -->
+
+        <section class="entete-page">
+
+            <h1>Matières et projets</h1>
+
+        </section>
+
+
+        <!-- Tableau des matières étudiées -->
+
+        <section class="matieres">
+
+            <h2>Matières étudiées</h2>
+
+            <div class="tableau">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Domaine</th>
+                            <th>Matières</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="ligne-alternee">
+
+                            <td class="domaine-matiere">
+                                Programmation et données
+                            </td>
+
+                            <td>
+                                Programmation Web I, Python, C,
+                                Bases de données
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td class="domaine-matiere">
+                                Systèmes et réseaux
+                            </td>
+
+                            <td>
+                                Système logique, Architecture des ordinateurs,
+                                Systèmes d'exploitation, Transmission des données
+                            </td>
+
+                        </tr>
+
+
+                        <tr class="ligne-alternee">
+
+                            <td class="domaine-matiere">
+                                Mathématiques
+                            </td>
+
+                            <td>
+                                Mathématiques, Probabilités et statistiques
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td class="domaine-matiere">
+                                Gestion
+                            </td>
+
+                            <td>
+                                Comptabilité, Entrepreneuriat
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projets académiques réalisés -->
+
+        <section class="section-espace projets-academiques">
+
+            <h2>Projets académiques réalisés</h2>
+
+
+            <!-- Boutons de filtrage -->
+
+            <p class="filtres barre-filtres">
+
+                <input type="button"
+                       id="filtre-tous"
+                       value="Tous"
+                       class="controle filtre-actif"
+                       onclick="filtrerProjets(0)" />
+
+                <input type="button"
+                       id="filtre-data"
+                       value="IA &amp; Data"
+                       class="controle"
+                       onclick="filtrerProjets(1)" />
+
+                <input type="button"
+                       id="filtre-dev"
+                       value="Développement"
+                       class="controle"
+                       onclick="filtrerProjets(2)" />
+
+                <input type="button"
+                       id="filtre-erp"
+                       value="ERP"
+                       class="controle"
+                       onclick="filtrerProjets(3)" />
+
+            </p>
+
+
+            <!-- Nombre de projets affichés -->
+
+            <p id="nombre-projets" class="resultat-filtre">
+                5 projets affichés
+            </p>
+
+
+            <!-- Galerie des projets -->
+
+            <div class="galerie">
+
+
+                <!-- Projet 1 : Intelligence artificielle -->
+
+                <article class="carte carte-projet" id="projet1">
+
+                    <img src="images/projet-ia.png"
+                         alt="Illustration de classification de textes" />
+
+                    <div class="carte-interieur">
+
+                        <p class="categorie">
+                            IA et traitement du langage
+                        </p>
+
+                        <h3>Détection de fake news</h3>
+
+                        <p>
+                            Classification automatique de textes
+                            avec Python, Transformers et NLP.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Projet 2 : ERP -->
+
+                <article class="carte carte-projet" id="projet2">
+
+                    <img src="images/projet-erp.png"
+                         alt="Illustration d’un catalogue et d’un système de gestion" />
+
+                    <div class="carte-interieur">
+
+                        <p class="categorie">ERP</p>
+
+                        <h3>Marketplace d’artisans locaux</h3>
+
+                        <p>
+                            Plateforme de vente pour artisans
+                            réalisée avec Odoo.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Projet 3 : Application de gestion -->
+
+                <article class="carte carte-projet" id="projet3">
+
+                    <img src="images/projet-app.png"
+                         alt="Illustration d’une application de gestion scolaire" />
+
+                    <div class="carte-interieur">
+
+                        <p class="categorie">Application de gestion</p>
+
+                        <h3>Gestion d’une école primaire</h3>
+
+                        <p>Application développée en C#.</p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Projet 4 : Développement Web -->
+
+                <article class="carte carte-projet" id="projet4">
+
+                    <img src="images/projet-web.png"
+                         alt="Illustration d’une interface de commerce en ligne" />
+
+                    <div class="carte-interieur">
+
+                        <p class="categorie">Développement Web</p>
+
+                        <h3>Site e-commerce</h3>
+
+                        <p>
+                            Catalogue de produits et navigation
+                            en HTML et CSS.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Projet 5 : Business Intelligence -->
+
+                <article class="carte carte-projet" id="projet5">
+
+                    <img src="images/projet-bi.png"
+                         alt="Illustration de graphiques analytiques" />
+
+                    <div class="carte-interieur">
+
+                        <p class="categorie">Business Intelligence</p>
+
+                        <h3>Tableau de bord analytique</h3>
+
+                        <p>
+                            Visualisation d’indicateurs
+                            avec Power BI et DAX.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+
+        </section>
+
+    </div>
+
+
+    <!-- Pied de page -->
+
+    <footer>
+
+        <div class="conteneur">
+
+            <p>
+                © Zainab Alouini · Portfolio académique · 2026–2027
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

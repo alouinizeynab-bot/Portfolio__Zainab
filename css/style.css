@@ -1,0 +1,2792 @@
+
+/* ==========================================================
+   STYLES COMMUNS A TOUTES LES PAGES
+   ========================================================== */
+
+/* 1. Présentation générale : palette bleu nuit, ivoire et or. */
+body {
+    margin: 0;
+    background-color: #f5f4ef;
+    color: #182b3b;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 165%;
+    font-size: 16px;
+}
+.conteneur { width: 92%; max-width: 1210px; margin: auto; }
+p { margin: 0 0 13px 0; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 115%; }
+h1 { font-size: 51px; margin: 0 0 14px 0; }
+h2 { font-size: 31px; margin: 0 0 14px 0; }
+h3 { font-size: 23px; margin: 0 0 9px 0; }
+a { color: #08766f; font-weight: bold; text-decoration: none; }
+a:hover { color: #183b50; text-decoration: underline; }
+ul, ol { padding-left: 25px; }
+li { margin-bottom: 8px; }
+img { max-width: 100%; }
+.accent { color: #c7a473; }
+.petit { font-size: 13px; color: #536c72; }
+.categorie { font-size: 13px; color: #07746e; font-weight: bold; margin-bottom: 9px; }
+.sur-titre { font-size: 13px; color: #a6e1d7; font-weight: bold; }
+.colonnes { display: flex; gap: 24px; }
+.colonnes article, .colonnes aside { flex: 1; min-width: 0; }
+.contenu { padding: 31px 0 58px 0; }
+.section-espace { margin-top: 34px; }
+
+/* 2. Navigation : les dix rubriques sont regroupées sans menu en double. */
+header { background-color: #101f31; padding: 18px 0 13px 0; color: #ffffff; }
+.identite { display: flex; gap: 20px; }
+.marque { font-size: 22px; font-weight: bold; margin: 0; }
+.marque a { color: #ffffff; }
+.marque a:hover { text-decoration: none; }
+.monogramme { background-color: #d9bb8e; color: #101f31; border-radius: 3px; padding: 5px 8px; margin-right: 8px; }
+.signature { flex: 1; text-align: right; margin: 4px 0 0 0; color: #b9cbd4; font-size: 13px; }
+nav { display: flex; gap: 13px; margin-top: 17px; border-top: 1px solid #3a5362; padding-top: 11px; }
+.nav-groupe { flex: 1; min-width: 0; line-height: 2.5; }
+.nav-activites { flex: 1.85; }
+.nav-titre { font-size: 11px; color: #a9c0c6; font-weight: bold; margin: 0; }
+nav a { color: #e1e9eb; font-size: 13px; padding: 7px 9px; border-radius: 4px; margin-right: 1px; }
+nav a:hover, nav a.actif { background-color: #d9bb8e; color: #14293a; text-decoration: none; }
+footer { background-color: #101f31; color: #b9cbd4; padding: 23px 0; font-size: 13px; }
+footer p { margin: 0; }
+
+.actions { margin: 20px 0 0 0; line-height: 3; }
+.bouton, input[type="button"], input[type="submit"] {
+    background-color: #d9bb8e;
+    color: #132b3a;
+    border: 1px solid #c4a575;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 11px 17px;
+    cursor: pointer;
+}
+.bouton:hover, input[type="button"]:hover, input[type="submit"]:hover { background-color: #efd5af; color: #132b3a; text-decoration: none; }
+.lien-clair { color: #b9ece1; }
+.lien-clair:hover { color: #ffffff; }
+
+/* 4. Titres de pages et cartes génériques. */
+.entete-page { background: linear-gradient(to right, #101f31, #244b5b); color: #ffffff; border-radius: 9px; padding: 28px 33px 20px; margin-bottom: 25px; }
+.entete-page .introduction { color: #dce8eb; font-size: 17px; max-width: 830px; }
+.carte { background-color: #ffffff; border: 1px solid #dbe1da; border-radius: 9px; padding: 25px; }
+.carte:hover { border-color: #a7bbb4; box-shadow: 0 5px 14px #d1dcd6; }
+
+input.controle, input[type="reset"] {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; color: #16495a;
+    border: 1px solid #b7c9c7; border-radius: 5px;
+    padding: 10px 14px; font-weight: bold; font-size: 14px; cursor: pointer;
+    margin: 3px 5px 3px 0;
+}
+input.controle:hover, input[type="reset"]:hover { background-color: #dcebe7; }
+/* 11. Contact et quiz. */
+fieldset { border: 1px solid #d0dbd9; border-radius: 7px; padding: 18px; margin: 0 0 15px 0; }
+legend { color: #1c4a54; font-weight: bold; }
+label, input[type="radio"] { cursor: pointer; }
+input[type="text"], textarea {
+    width: 90%; color: #182b3b; background-color: #f7f9f7;
+    border: 1px solid #bdccca; border-radius: 5px;
+    padding: 12px; font-family: Arial, sans-serif; font-size: 16px;
+}
+input[type="text"]:focus, textarea:focus { border-color: #08766f; }
+textarea { max-width: 90%; }
+
+/* ==========================================================
+   01. INDEX.HTML - ACCUEIL
+   ========================================================== */
+
+/* 3. Accueil : une seule biographie et une image éditoriale. */
+.accueil .contenu { padding-top: 26px; }
+.accueil-hero {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: #ffffff;
+    padding: 38px;
+    border-radius: 12px;
+    box-shadow: 0 9px 25px #cbd2d1;
+    gap: 31px;
+}
+.accueil-texte { padding: 11px 0; }
+.accueil-texte h1 { font-size: 91px; line-height: 97%; margin: 19px 0 25px 0; }
+.accueil-texte h2 { color: #d9bb8e; font-size: 31px; margin-bottom: 17px; }
+.accueil-texte p { color: #dce8eb; max-width: 484px; font-size: 17px; }
+.accueil-texte .sur-titre { font-size: 13px; color: #a6e1d7; }
+.accueil-image { flex: 1.15; margin: auto 0; }
+.accueil-image img { width: 100%; border-radius: 8px; border: 1px solid #52707d; }
+@media (max-width: 850px) {
+    .accueil-hero { padding: 22px; gap: 14px; }
+    .accueil-texte h1 { font-size: 62px; }
+    .accueil-texte h2 { font-size: 27px; }
+}
+/*****************************************/
+/* ======================================
+   ANIMATIONS DE LA PAGE D'ACCUEIL
+   ====================================== */
+
+
+/* 1. Apparition progressive des textes */
+
+@keyframes apparitionTexte {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Sous-titre */
+
+.accueil-texte .sur-titre {
+    animation: apparitionTexte 0.8s ease-out both;
+}
+
+
+/* Nom et prénom */
+
+.accueil-texte h1 {
+    animation: apparitionTexte 0.9s ease-out 0.2s both;
+}
+
+
+/* Présentation personnelle */
+
+.accueil-texte p:not(.sur-titre):not(.actions) {
+    animation: apparitionTexte 0.9s ease-out 0.5s both;
+}
+
+
+/* Bouton */
+
+.accueil-texte .actions {
+    animation: apparitionTexte 0.9s ease-out 0.8s both;
+}
+
+
+
+/* 2. Ligne dorée animée sous le nom */
+
+.accueil-texte h1::after {
+
+    content: "";
+    display: block;
+
+    width: 100px;
+    height: 3px;
+
+    background-color: #d9bb8e;
+
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+    animation: ligneDoree 1.2s ease-out 0.6s both;
+
+}
+
+
+@keyframes ligneDoree {
+
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100px;
+    }
+
+}
+
+
+
+/* 3. Apparition élégante de l'image */
+
+@keyframes apparitionImage {
+
+    from {
+        opacity: 0;
+        transform: translateX(40px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+
+}
+
+
+.accueil-image {
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    animation: apparitionImage 1.2s ease-out both;
+
+}
+
+
+
+/* 4. Reflet lumineux sur l'image */
+
+.accueil-image::after {
+
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+
+    pointer-events: none;
+
+    animation: reflet 1.5s ease-out 1.2s both;
+
+}
+
+
+@keyframes reflet {
+
+    from {
+        left: -100%;
+    }
+
+    to {
+        left: 140%;
+    }
+
+}
+
+
+
+/* 5. Agrandissement fluide de l'image */
+
+.accueil-image img {
+
+    display: block;
+    width: 100%;
+
+    transition: transform 0.7s ease;
+
+}
+
+
+.accueil-image:hover img {
+
+    transform: scale(1.05);
+
+}
+
+
+
+/* 6. Animation du bouton au survol */
+
+.accueil .bouton {
+
+    display: inline-block;
+    line-height: 1.5;
+
+    transition: transform 0.3s,
+                box-shadow 0.3s,
+                background-color 0.3s;
+
+}
+
+
+.accueil .bouton:hover {
+
+    transform: translateY(-4px);
+
+    background-color: #efd5af;
+
+    box-shadow: 0 7px 20px rgba(217, 187, 142, 0.45);
+
+}
+
+
+/* Respect des préférences de mouvement du visiteur */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .accueil-texte .sur-titre,
+    .accueil-texte h1,
+    .accueil-texte h1::after,
+    .accueil-texte p,
+    .accueil-image,
+    .accueil-image::after {
+        animation: none;
+    }
+
+    .accueil-image img,
+    .accueil .bouton {
+        transition: none;
+    }
+
+    .accueil-image:hover img,
+    .accueil .bouton:hover {
+        transform: none;
+    }
+
+}
+
+
+
+/* ==========================================================
+   02. PARCOURS.HTML - PARCOURS ACADEMIQUE
+   ========================================================== */
+
+/* 5. Parcours : une chronologie, aucun tableau qui le répète. */
+.formation-liste { border-left: 3px solid #c7a473; padding-left: 24px; }
+.formation { background-color: #ffffff; border: 1px solid #e0e3db; border-radius: 8px; margin-bottom: 16px; padding: 23px 26px; }
+.formation-date { width: 155px; color: #4a676f; border-right: 1px solid #d8e0da; }
+.formation-date .formation-annee { font-family: Georgia, serif; font-size: 33px; color: #213d4e; margin-bottom: 3px; }
+.formation-date p { margin-bottom: 3px; }
+.formation-contenu { flex: 1; min-width: 0; }
+.formation-contenu p { margin-bottom: 4px; }
+
+@media (max-width: 850px) {
+    .formation-date { width: 100%; border-right: 0; border-bottom: 1px solid #d8e0da; padding-bottom: 9px; }
+    .formation-liste { padding-left: 10px; }
+}
+/* ======================================
+   PAGE PARCOURS - TIMELINE ANIMÉE
+   ====================================== */
+
+
+/* Suppression de l'ancienne ligne fixe */
+
+.parcours .formation-liste {
+
+    position: relative;
+    border-left: none;
+    padding-left: 42px;
+
+}
+
+/* 1. Ligne dorée animée */
+
+.parcours .formation-liste::before {
+
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 12px;
+
+    width: 3px;
+    height: 100%;
+
+    background: linear-gradient(
+        #d9bb8e,
+        #08766f
+    );
+
+    animation: tracerParcours 1.5s ease-out both;
+
+}
+
+@keyframes tracerParcours {
+
+    from {
+        height: 0;
+    }
+
+    to {
+        height: 100%;
+    }
+
+}
+
+/* 2. Présentation des cartes */
+
+.parcours .formation {
+
+    position: relative;
+
+    padding: 28px;
+
+    background-color: white;
+
+    border: 1px solid #dbe1da;
+    border-radius: 10px;
+
+    margin-bottom: 24px;
+
+    animation: apparitionEtape 0.8s ease-out backwards;
+
+    transition: transform 0.4s,
+                box-shadow 0.4s,
+                border-color 0.4s;
+
+}
+
+/* 3. Apparition successive des étapes */
+
+@keyframes apparitionEtape {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(16px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+}
+.parcours .etape-1 {
+    animation-delay: 0.1s;
+}
+
+.parcours .etape-2 {
+    animation-delay: 0.45s;
+}
+
+.parcours .etape-3 {
+    animation-delay: 0.8s;
+}
+
+/* 4. Points de la frise chronologique */
+
+.parcours .formation::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 35px;
+    left: -40px;
+
+    width: 16px;
+    height: 16px;
+
+    border: 3px solid #c7a473;
+    border-radius: 50%;
+
+    background-color: white;
+
+    box-shadow: 0 0 10px #d9bb8e;
+
+}
+
+/* 5. Mise en valeur de la formation actuelle */
+
+.parcours .formation-actuelle {
+
+    background: linear-gradient(
+        to right,
+        #e7f0eb,
+        white
+    );
+
+    border: 1px solid #92b8ad;
+
+    border-right: 5px solid #08766f;
+
+}
+.parcours .formation-actuelle::before {
+
+    background-color: #08766f;
+
+    border-color: #08766f;
+
+}
+/* 6. Style des années */
+
+.parcours .formation-annee {
+
+    font-family: Georgia, serif;
+
+    font-size: 36px;
+
+    color: #173e50;
+
+    font-weight: bold;
+
+}
+/* 7. Style des statuts */
+
+.parcours .statut {
+
+    color: #08766f;
+
+    background-color: #e7f0eb;
+
+    padding: 6px 10px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+}
+.parcours .statut-actuel {
+
+    background-color: #08766f;
+
+    color: white;
+
+}
+/* 8. Effet au survol d'une carte */
+
+.parcours .formation:hover {
+
+    transform: translateX(5px);
+
+    box-shadow: 0 8px 22px rgba(16, 31, 49, 0.15);
+
+    border-color: #c7a473;
+
+}
+
+/* 9. Adaptation aux petits écrans */
+
+@media (max-width: 850px) {
+
+    .parcours .formation-liste {
+
+        padding-left: 31px;
+
+    }
+
+    .parcours .formation-liste::before {
+
+        left: 8px;
+
+    }
+
+    .parcours .formation::before {
+
+        left: -31px;
+
+        width: 12px;
+
+        height: 12px;
+
+    }
+
+}
+/* 10. Réduction du mouvement si nécessaire */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .parcours .formation,
+    .parcours .formation-liste::before {
+
+        animation: none;
+        transition: none;
+
+    }
+    .parcours .formation:hover {
+
+        transform: none;
+
+    }
+
+}
+
+/* ==========================================================
+   03. COMPETENCES.HTML - COMPETENCES
+   ========================================================== */
+
+/* 6. Compétences : une liste structurée et sélection de domaine. */
+.competence-explorateur select {
+    font-family: Arial, sans-serif; font-size: 15px;
+    background-color: #f3f7f4; color: #182b3b;
+    border: 1px solid #afc2bd; border-radius: 5px; padding: 11px; margin: 4px 6px;
+}
+.competence-ligne { border-top: 1px solid #d4e0d9; padding: 19px 0; }
+.competence-titre { width: 290px; min-width: 0; }
+.competence-titre h2 { font-size: 22px; margin: 0; }
+.competence-valeurs { flex: 1; line-height: 2.9; }
+.pastille {
+    background-color: #e7f0eb;
+    color: #214a51;
+    padding: 7px 12px;
+    border: 1px solid #bed3ca;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-right: 5px;
+}
+.pastille:hover { background-color: #d0e5db; }
+.langues { background-color: #e7ece4; padding: 22px; border-radius: 8px; }
+.langues-liste { display: flex; gap: 22px; margin-bottom: 0; }
+
+@media (max-width: 850px) {
+    .competence-titre { width: 100%; }
+    .competence-ligne { gap: 4px; }
+}
+/*** animation page compétences */ 
+/* ===================================
+   PAGE COMPETENCES
+   =================================== */
+
+
+/* Apparence des cartes */
+
+.competences .bloc-competence {
+    background-color: white;
+    color: #101f31;
+    border: 1px solid #e4e1da;
+    border-top: 3px solid #c7a473;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+
+/* Effet au survol des cartes */
+
+.competences .bloc-competence:hover {
+    transform: translateY(-4px);
+    border-color: #c7a473;
+    box-shadow: 0 10px 24px rgba(16, 31, 49, 0.12);
+}
+
+
+/* Titres des domaines */
+
+.competences .bloc-competence h2 {
+    color: #101f31;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+
+/* Symboles devant les titres */
+
+.competences .symbole {
+    color: #b28b53;
+    font-size: 25px;
+    margin-right: 8px;
+}
+
+
+/* Petite ligne dorée sous les titres */
+
+.competences .bloc-competence h2::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: #c7a473;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+
+/* La ligne s'agrandit au survol */
+
+.competences .bloc-competence:hover h2::after {
+    width: 75px;
+}
+
+
+/* Sous-titres des catégories */
+
+.competences .bloc-competence .categorie {
+    color: #244b5b;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+/* Organisation des technologies */
+
+.competences .competence-valeurs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+
+/* Apparence des technologies */
+
+.competences .bloc-competence .pastille {
+    background-color: #edf2f4;
+    color: #244b5b;
+    border: 1px solid #dce5e9;
+    border-radius: 7px;
+    padding: 8px 13px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+
+/* Effet au survol des technologies */
+
+.competences .bloc-competence .pastille:hover {
+    background-color: #101f31;
+    color: white;
+    border-color: #101f31;
+}
+
+
+/* Respect des préférences d'animation */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .competences .bloc-competence,
+    .competences .bloc-competence h2::after,
+    .competences .bloc-competence .pastille {
+        animation: none;
+        transition: none;
+        transform: none;
+    }
+}
+
+
+/* ==========================================================
+   04. EXPERIENCES.HTML - EXPERIENCES PROFESSIONNELLES
+   ========================================================== */
+
+/* 7. Expériences : présentation du PFE et du stage, dans cette page uniquement. */
+.experience-vedette { border: 1px solid #d7dfd8; background-color: #ffffff; border-radius: 10px; overflow: hidden; }
+.experience-en-tete { background: linear-gradient(to right, #132538, #24505b); gap: 0; color: #ffffff; }
+.experience-intro { padding: 28px 32px; }
+.experience-intro .categorie { color: #a6e1d7; }
+.experience-intro h2 { font-size: 57px; margin-bottom: 7px; }
+.experience-type { color: #d9bb8e; font-weight: bold; }
+.experience-photo img { width: 100%; }
+.experience-detail { padding: 26px; }
+.responsabilite { border-left: 3px solid #c7a473; padding-left: 15px; }
+.responsabilite p { margin-bottom: 0; }
+.illustration-video { background-color: #edf2ee; padding: 24px 26px; }
+.illustration-video article { flex: 0.8; }
+video { max-width: 100%; border-radius: 6px; }
+.stage { background-color: #ffffff; border-top: 4px solid #08766f; padding: 25px; border-radius: 6px; }
+
+@media (max-width: 850px) {
+    .experience-intro h2 { font-size: 44px; }
+}
+/********** code page expériences */
+/* ==========================================
+   PAGE EXPERIENCES PROFESSIONNELLES
+   ========================================== */
+
+
+/* Bloc principal du projet SOFONN */
+
+.experiences .experience-vedette {
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 15px;
+    padding: 0;
+    box-shadow: 0 6px 22px rgba(16, 31, 49, 0.08);
+    overflow: hidden;
+}
+
+
+/* Présentation principale du PFE */
+
+.experiences .experience-en-tete {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+}
+
+
+.experiences .experience-intro {
+    padding: 10px;
+}
+
+
+.experiences .experience-intro .categorie {
+    color: #d9bb8e;
+    font-weight: bold;
+}
+
+
+.experiences .experience-intro h2 {
+    color: white;
+    font-size: 54px;
+    margin-top: 15px;
+    margin-bottom: 18px;
+}
+
+
+/* Encadré du projet de fin d'études */
+
+.experiences .experience-type {
+    display: inline-block;
+    background-color: #d9bb8e;
+    color: #101f31;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* Image maritime */
+
+.experiences .experience-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #d9bb8e;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Organisation des trois responsabilités */
+
+.experiences .experience-detail {
+    padding: 28px;
+    gap: 20px;
+}
+
+
+/* Cartes des responsabilités */
+
+.experiences .responsabilite {
+    background-color: #f1f4f5;
+    color: #101f31;
+    border: 1px solid #e0e5e7;
+    border-top: 3px solid #c7a473;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+
+.experiences .responsabilite h3 {
+    color: #244b5b;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+
+/* Effet au passage de la souris */
+
+.experiences .responsabilite:hover {
+    background-color: white;
+    border-color: #c7a473;
+    box-shadow: 0 6px 18px rgba(16, 31, 49, 0.12);
+}
+
+
+/* ==========================================
+   PARTIE VIDEO
+   ========================================== */
+
+
+/* Encadrement de la présentation vidéo */
+
+.experiences .illustration-video {
+    background-color: #edf2f4;
+    color: #101f31;
+    border-top: 1px solid #dce3e6;
+    margin: 0;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+}
+
+
+.experiences .illustration-video h3 {
+    color: #244b5b;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+
+.experiences .illustration-video article {
+    flex: 1;
+}
+
+
+.experiences .illustration-video aside {
+    flex: 1.3;
+}
+
+
+/* Vidéo */
+
+.experiences .illustration-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(16, 31, 49, 0.15);
+}
+
+
+/* Petite précision sous la description */
+
+.experiences .illustration-video .petit {
+    color: #536c72;
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+/* ==========================================
+   STAGE CLINISYS
+   ========================================== */
+
+
+.experiences .stage {
+    background-color: white;
+    color: #101f31;
+    border: 1px solid #dddcd6;
+    border-left: 5px solid #c7a473;
+    border-radius: 12px;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+    box-shadow: 0 6px 22px rgba(16, 31, 49, 0.08);
+}
+
+
+/* Entreprise et période du stage */
+
+.experiences .stage .categorie {
+    color: #96703c;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+.experiences .stage h2 {
+    color: #101f31;
+    margin-bottom: 15px;
+}
+
+
+.experiences .stage article p {
+    line-height: 1.8;
+}
+
+
+/* Encadré des missions */
+
+.experiences .stage aside {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+
+.experiences .stage aside h3 {
+    color: #d9bb8e;
+    margin-bottom: 18px;
+}
+
+
+.experiences .stage aside ul {
+    margin-bottom: 0;
+}
+
+
+.experiences .stage aside li {
+    color: white;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .experiences .colonnes {
+        flex-direction: column;
+    }
+
+    .experiences .experience-en-tete,
+    .experiences .experience-detail,
+    .experiences .illustration-video,
+    .experiences .stage {
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .experiences .experience-intro h2 {
+        font-size: 38px;
+    }
+
+    .experiences .experience-photo,
+    .experiences .illustration-video aside {
+        width: 100%;
+    }
+
+}
+
+/* ==========================================================
+   05. EVENEMENTS.HTML - EVENEMENTS ET FORMATIONS
+   ========================================================== */
+
+/* 8. Engagement associatif. */
+.engagement-vedette { border: 1px solid #dae2db; border-radius: 9px; background-color: #ffffff; gap: 0; overflow: hidden; }
+.engagement-identite { padding: 32px; background: linear-gradient(to right, #101f31, #2f5963); color: #ffffff; }
+.engagement-identite h2 { font-size: 46px; }
+.engagement-missions { padding: 30px; }
+
+/** evenement */
+/* ==========================================
+   PAGE EVENEMENTS ET FORMATIONS
+   ========================================== */
+
+
+/* Bloc principal */
+
+.evenements .engagement-vedette {
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(16, 31, 49, 0.08);
+    gap: 0;
+}
+
+
+/* Présentation du Microsoft Tech Club */
+
+.evenements .engagement-identite {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-left: 5px solid #c7a473;
+}
+
+
+/* Institut et période */
+
+.evenements .engagement-identite .sur-titre {
+    color: #d9bb8e;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* Nom du club */
+
+.evenements .engagement-identite h2 {
+    color: white;
+    font-size: 43px;
+    margin-bottom: 20px;
+}
+
+
+/* Petite ligne dorée */
+
+.evenements .ligne-club {
+    width: 55px;
+    height: 3px;
+    background-color: #d9bb8e;
+    margin-bottom: 22px;
+}
+
+
+/* Rôle au sein du club */
+
+.evenements .role-club {
+    color: #e1e8ee;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   ENGAGEMENT ASSOCIATIF
+   ========================================== */
+
+
+.evenements .engagement-missions {
+    background-color: white;
+    color: #101f31;
+    padding: 30px;
+}
+
+
+/* Titres des rubriques */
+
+.evenements .engagement-missions h3 {
+    color: #101f31;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+
+/* Symboles devant les titres */
+
+.evenements .symbole-club {
+    color: #b28b53;
+    font-size: 25px;
+    margin-right: 8px;
+}
+
+
+/* Liste des missions */
+
+.evenements .missions-club ul {
+    padding-left: 22px;
+}
+
+
+.evenements .missions-club li {
+    background-color: #f1f4f5;
+    color: #244b5b;
+    border-left: 3px solid #c7a473;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+
+/* Effet au passage de la souris */
+
+.evenements .missions-club li:hover {
+    background-color: #e7edef;
+    border-left-color: #244b5b;
+    box-shadow: 0 3px 10px rgba(16, 31, 49, 0.08);
+}
+
+/* ==========================================
+   PAGE EVENEMENTS ET FORMATIONS
+   ========================================== */
+
+
+/* Bloc principal */
+
+.evenements .engagement-vedette {
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(16, 31, 49, 0.08);
+    gap: 0;
+}
+
+
+/* Présentation du Microsoft Tech Club */
+
+.evenements .engagement-identite {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-left: 5px solid #c7a473;
+}
+
+
+/* ==========================================
+   LOGO DU CLUB
+   ========================================== */
+
+
+/* Encadré du logo */
+
+.evenements .logo-club {
+    background-color: white;
+    width: 150px;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #d9bb8e;
+    margin-bottom: 28px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Apparence de l'image */
+
+.evenements .logo-club img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* Effet au survol du logo */
+
+.evenements .logo-club:hover {
+    border-color: #c7a473;
+    box-shadow: 0 5px 22px rgba(199, 164, 115, 0.35);
+}
+
+
+/* Institut et période */
+
+.evenements .engagement-identite .sur-titre {
+    color: #d9bb8e;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* Nom du club */
+
+.evenements .engagement-identite h2 {
+    color: white;
+    font-size: 43px;
+    margin-bottom: 20px;
+}
+
+
+/* Ligne dorée */
+
+.evenements .ligne-club {
+    width: 55px;
+    height: 3px;
+    background-color: #d9bb8e;
+    margin-bottom: 22px;
+}
+
+
+/* Rôle au sein du club */
+
+.evenements .role-club {
+    color: #e1e8ee;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   ENGAGEMENT ASSOCIATIF
+   ========================================== */
+
+
+.evenements .engagement-missions {
+    background-color: white;
+    color: #101f31;
+    padding: 30px;
+}
+
+
+/* Titres des rubriques */
+
+.evenements .engagement-missions h3 {
+    color: #101f31;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+
+/* Symboles devant les titres */
+
+.evenements .symbole-club {
+    color: #b28b53;
+    font-size: 25px;
+    margin-right: 8px;
+}
+
+
+/* Liste des missions */
+
+.evenements .missions-club ul {
+    padding-left: 22px;
+}
+
+
+.evenements .missions-club li {
+    background-color: #f1f4f5;
+    color: #244b5b;
+    border-left: 3px solid #c7a473;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+
+/* Effet au survol des missions */
+
+.evenements .missions-club li:hover {
+    background-color: #e7edef;
+    border-left-color: #244b5b;
+    box-shadow: 0 3px 10px rgba(16, 31, 49, 0.08);
+}
+
+
+/* ==========================================
+   FORMATIONS SUIVIES
+   ========================================== */
+
+
+.evenements .formations-club {
+    background-color: #edf2f4;
+    border: 1px solid #dce4e7;
+    border-radius: 10px;
+    margin-top: 25px;
+    padding: 22px;
+}
+
+
+.evenements .formations-club h3 {
+    color: #244b5b;
+    margin-bottom: 12px;
+}
+
+
+.evenements .formations-club p {
+    color: #52616c;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .evenements .engagement-vedette {
+        flex-direction: column;
+    }
+
+    .evenements .engagement-identite,
+    .evenements .engagement-missions {
+        padding: 25px;
+    }
+
+    .evenements .engagement-identite h2 {
+        font-size: 34px;
+    }
+
+    .evenements .logo-club {
+        width: 120px;
+    }
+
+}
+
+
+/* ==========================================
+   FORMATIONS SUIVIES
+   ========================================== */
+
+
+/* Encadré de la formation en cybersécurité */
+
+.evenements .formations-club {
+    background-color: #edf2f4;
+    border: 1px solid #dce4e7;
+    border-radius: 10px;
+    margin-top: 25px;
+    padding: 22px;
+}
+
+
+.evenements .formations-club h3 {
+    color: #244b5b;
+    margin-bottom: 12px;
+}
+
+
+.evenements .formations-club p {
+    color: #52616c;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .evenements .engagement-vedette {
+        flex-direction: column;
+    }
+
+    .evenements .engagement-identite,
+    .evenements .engagement-missions {
+        padding: 25px;
+    }
+
+    .evenements .engagement-identite h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* ==========================================================
+   06. PROJETS.HTML - MATIERES ET PROJETS
+   ========================================================== */
+
+/* 9. Matières : un tableau ; projets : une galerie filtrable. */
+.matieres { background-color: #ffffff; border: 1px solid #dbe1da; border-radius: 8px; padding: 24px; }
+.tableau { overflow: auto; }
+table { width: 100%; background-color: #ffffff; border: 1px solid #d6dfda; }
+th { text-align: left; background-color: #234955; color: #ffffff; padding: 13px; }
+td { border-bottom: 1px solid #d7e2dc; padding: 12px; }
+.filtres { margin: 12px 0; line-height: 2.9; }
+
+input.filtre-actif { background-color: #16495a; color: #ffffff; border-color: #16495a; }
+.resultat-filtre { font-size: 14px; color: #537078; }
+.galerie { overflow: hidden; }
+.galerie .carte-projet { float: left; width: 47.7%; margin: 0 1% 18px 1%; padding: 0; overflow: hidden; }
+.carte-projet img { width: 100%; }
+.carte-interieur { padding: 18px 22px; min-height: 137px; }
+
+@media (max-width: 850px) {
+    .galerie .carte-projet { float: none; width: 99%; margin: 0 0 15px 0; }
+    .carte-interieur { min-height: 0; }
+    .galerie .carte-projet { padding: 0; }
+}
+/* ==========================================
+   PAGE MATIERES ET PROJETS
+   ========================================== */
+
+
+/* Bloc des matières étudiées */
+
+.projets .matieres {
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 5px 18px rgba(16, 31, 49, 0.06);
+}
+
+
+.projets .matieres h2 {
+    color: #101f31;
+    margin-bottom: 22px;
+}
+
+
+/* ==========================================
+   TABLEAU DES MATIERES
+   ========================================== */
+
+
+/* Tableau principal */
+
+.projets .matieres table {
+    width: 100%;
+    background-color: white;
+    border: 1px solid #dce3e6;
+}
+
+
+/* En-tête du tableau */
+
+.projets .matieres th {
+    background-color: #101f31;
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+
+
+/* Cellules du tableau */
+
+.projets .matieres td {
+    padding: 17px;
+    border-bottom: 1px solid #dce3e6;
+    line-height: 1.7;
+}
+
+
+/* Première colonne */
+
+.projets .domaine-matiere {
+    color: #244b5b;
+    font-weight: bold;
+    width: 32%;
+}
+
+
+/* Alternance des couleurs des lignes */
+
+.projets .ligne-alternee {
+    background-color: #f1f4f5;
+}
+
+
+/* Effet au survol des lignes */
+
+.projets .matieres tbody tr:hover {
+    background-color: #e6edef;
+}
+
+
+/* ==========================================
+   FILTRAGE DES PROJETS
+   ========================================== */
+
+
+.projets .projets-academiques h2 {
+    color: #101f31;
+    margin-bottom: 20px;
+}
+
+
+/* Encadré des boutons */
+
+.projets .barre-filtres {
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+
+/* Boutons de filtrage */
+
+.projets .barre-filtres .controle {
+    background-color: white;
+    color: #16495a;
+    border: 1px solid #b7c9c7;
+    border-radius: 6px;
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Bouton sélectionné par défaut */
+
+.projets .barre-filtres .filtre-actif {
+    background-color: #16495a;
+    color: white;
+}
+
+
+/* Effet au survol des boutons */
+
+.projets .barre-filtres .controle:hover {
+    box-shadow: 0 3px 10px rgba(16, 31, 49, 0.12);
+    border-color: #c7a473;
+}
+
+
+/* Nombre de projets affichés */
+
+.projets .resultat-filtre {
+    color: #52616c;
+    font-size: 14px;
+    margin-top: 18px;
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   GALERIE DES PROJETS
+   ========================================== */
+
+
+/* Organisation des cartes */
+
+.projets .galerie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    overflow: visible;
+}
+
+
+/* Apparence des cartes */
+
+.projets .galerie .carte-projet {
+    float: none;
+    width: 31%;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(16, 31, 49, 0.06);
+}
+
+
+/* Effet au passage de la souris */
+
+.projets .galerie .carte-projet:hover {
+    border-color: #c7a473;
+    box-shadow: 0 8px 25px rgba(16, 31, 49, 0.15);
+}
+
+
+/* Images des projets */
+
+.projets .carte-projet img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 3px solid #c7a473;
+}
+
+
+/* Contenu des cartes */
+
+.projets .carte-interieur {
+    padding: 22px;
+    min-height: 155px;
+}
+
+
+/* Catégories des projets */
+
+.projets .carte-interieur .categorie {
+    color: #96703c;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* Titres des projets */
+
+.projets .carte-interieur h3 {
+    color: #101f31;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+
+/* Descriptions */
+
+.projets .carte-interieur p {
+    line-height: 1.7;
+}
+
+
+/* Précision concernant les images */
+
+.projets .projets-academiques .petit {
+    background-color: #edf2f4;
+    border-left: 3px solid #c7a473;
+    color: #536c72;
+    padding: 13px 17px;
+    margin-top: 25px;
+    border-radius: 5px;
+    font-style: italic;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX TABLETTES
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .projets .galerie .carte-projet {
+        width: 47%;
+    }
+
+    .projets .matieres {
+        padding: 20px;
+    }
+
+}
+
+
+/* ==========================================
+   ADAPTATION AUX TELEPHONES
+   ========================================== */
+
+
+@media (max-width: 550px) {
+
+    .projets .galerie .carte-projet {
+        width: 98%;
+    }
+
+    .projets .carte-interieur {
+        min-height: 0;
+    }
+
+    .projets .matieres td,
+    .projets .matieres th {
+        padding: 10px;
+    }
+
+}
+
+
+/* ==========================================================
+   07. PASSIONS.HTML - PASSIONS ET QUALITES
+   ========================================================== */
+
+/* 10. Passions et témoignage : deux mises en page distinctes. */
+.personnalite { gap: 22px; }
+.interets { background-color: #ffffff; padding: 26px; border: 1px solid #dbe1da; border-radius: 8px; flex: 1.5; }
+.interet { padding: 15px 0 9px; border-top: 1px solid #d8e1d8; }
+.qualites { background: linear-gradient(to right, #101f31, #244b5b); padding: 27px; border-radius: 8px; color: #ffffff; }
+.qualites li { border-bottom: 1px solid #59777f; padding: 9px 0; }
+/* ==========================================
+   PAGE PASSIONS ET QUALITES
+   ========================================== */
+
+
+/* Présentation générale */
+
+.passions .personnalite {
+    display: block;
+}
+
+
+.passions .interets {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+
+.passions .interets h2 {
+    color: #101f31;
+    margin-bottom: 22px;
+}
+
+
+/* ==========================================
+   GALERIE DES CENTRES D'INTERET
+   ========================================== */
+
+
+/* Organisation des trois cartes */
+
+.passions .galerie-interets {
+    display: flex;
+    gap: 22px;
+}
+
+
+/* Apparence des cartes */
+
+.passions .interet {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 12px;
+    padding: 0;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(16, 31, 49, 0.08);
+}
+
+
+/* Images des centres d'intérêt */
+
+.passions .interet img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 3px solid #c7a473;
+}
+
+
+/* Contenu des cartes */
+
+.passions .texte-interet {
+    padding: 24px;
+}
+
+
+/* Titres */
+
+.passions .texte-interet h3 {
+    color: #101f31;
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+
+
+/* Descriptions */
+
+.passions .texte-interet p {
+    color: #52616c;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* Effet au passage de la souris */
+
+.passions .interet:hover {
+    border-color: #c7a473;
+    box-shadow: 0 8px 24px rgba(16, 31, 49, 0.15);
+}
+
+
+/* ==========================================
+   QUALITES PERSONNELLES
+   ========================================== */
+
+
+/* Encadré principal */
+
+.passions .qualites {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    border-radius: 12px;
+    border-left: 5px solid #c7a473;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+
+/* Titre des qualités */
+
+.passions .qualites h2 {
+    color: white;
+    margin-bottom: 24px;
+}
+
+
+/* Organisation des qualités sur une ligne */
+
+.passions .qualites ul {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* Encadré individuel de chaque qualité */
+
+.passions .qualites li {
+    flex: 1;
+    min-width: 0;
+    background-color: #244b5b;
+    color: #f6e7cf;
+    border: 1px solid #59777f;
+    border-radius: 6px;
+    padding: 18px 10px;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* Effet au survol des qualités */
+
+.passions .qualites li:hover {
+    background-color: #d9bb8e;
+    color: #101f31;
+    border-color: #d9bb8e;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .passions .galerie-interets {
+        flex-direction: column;
+    }
+
+    .passions .qualites ul {
+        flex-direction: column;
+    }
+
+    .passions .qualites {
+        padding: 22px;
+    }
+
+}
+
+
+/* ==========================================================
+   08. QUIZ.HTML - QUIZ
+   ========================================================== */
+
+.quiz-carte { max-width: 850px; margin: auto; padding: 30px; }
+.quiz-progression { border-bottom: 1px solid #d0dbd9; padding-bottom: 20px; margin-bottom: 23px; }
+.quiz-progression p { margin-bottom: 8px; }
+#numero-question { font-size: 16px; }
+#progression-texte { font-size: 14px; color: #537078; }
+.barre-progression { background-color: #e3eae5; border-radius: 10px; height: 12px; overflow: hidden; }
+#barre-reponses { background: linear-gradient(to right, #08766f, #8bc3ae); height: 12px; width: 0%; }
+.question { background-color: #ffffff; }
+.question legend { font-size: 20px; line-height: 135%; }
+.question p { background-color: #f3f6f4; padding: 11px 12px; border: 1px solid #dce5e0; border-radius: 6px; margin: 9px 0; }
+.question p:hover { background-color: #e1eee8; border-color: #97b8aa; }
+.quiz-resultat { max-width: 850px; margin-left: auto; margin-right: auto; border-top: 5px solid #08766f; }
+#note { font-size: 32px; color: #08766f; font-weight: bold; }
+#correction li { padding: 8px 0; border-bottom: 1px solid #dce5e0; }
+
+/* ==========================================
+   PAGE QUIZ
+   ========================================== */
+
+
+/* Carte principale du questionnaire */
+
+.page-quiz .quiz-carte {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 25px rgba(16, 31, 49, 0.08);
+}
+
+
+/* ==========================================
+   BARRE DE PROGRESSION
+   ========================================== */
+
+
+/* Encadré principal de progression */
+
+.page-quiz .quiz-progression {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 30px;
+}
+
+
+/* Organisation des indicateurs */
+
+.page-quiz .quiz-indicateurs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+
+/* Numéro de la question */
+
+.page-quiz #numero-question {
+    color: #d9bb8e;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+/* Nombre de réponses */
+
+.page-quiz #progression-texte {
+    color: white;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* Fond de la barre de progression */
+
+.page-quiz .barre-progression {
+    background-color: #59777f;
+    border-radius: 10px;
+    height: 10px;
+    overflow: hidden;
+}
+
+
+/* Partie remplie par JavaScript */
+
+.page-quiz #barre-reponses {
+    background: linear-gradient(to right, #c7a473, #f0d9b7);
+    height: 10px;
+}
+
+
+/* ==========================================
+   QUESTIONS ET REPONSES
+   ========================================== */
+
+
+/* Groupe de chaque question */
+
+.page-quiz .question {
+    background-color: white;
+    border: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+
+/* Titre de la question */
+
+.page-quiz .question legend {
+    color: #101f31;
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+
+/* Encadré de chaque réponse */
+
+.page-quiz .question p {
+    background-color: #f1f4f5;
+    border: 1px solid #dce3e6;
+    border-radius: 9px;
+    padding: 0;
+    margin-bottom: 12px;
+}
+
+
+/* Toute la réponse devient cliquable */
+
+.page-quiz .question label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #101f31;
+    padding: 19px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* Bouton radio */
+
+.page-quiz .question input[type="radio"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+
+/* Effet au passage de la souris */
+
+.page-quiz .question p:hover {
+    background-color: #e6edef;
+    border-color: #c7a473;
+    box-shadow: 0 3px 10px rgba(16, 31, 49, 0.08);
+}
+
+
+/* ==========================================
+   BOUTONS DE NAVIGATION
+   ========================================== */
+
+
+.page-quiz .quiz-navigation {
+    border-top: 1px solid #dce3e6;
+    padding-top: 18px;
+    margin-top: 25px;
+}
+
+
+.page-quiz .quiz-navigation input {
+    padding: 12px 20px;
+    border-radius: 7px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+
+
+/* Boutons principaux */
+
+.page-quiz .quiz-action-principale {
+    background-color: #d9bb8e;
+    color: #101f31;
+    border: 1px solid #c7a473;
+    border-radius: 7px;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+
+/* Effet au survol */
+
+.page-quiz .quiz-action-principale:hover {
+    background-color: #101f31;
+    color: white;
+    border-color: #101f31;
+}
+
+
+/* ==========================================
+   RESULTAT DU QUIZ
+   ========================================== */
+
+
+/* Carte du résultat */
+
+.page-quiz .quiz-resultat {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-top: 5px solid #c7a473;
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 8px 25px rgba(16, 31, 49, 0.08);
+}
+
+
+/* Mention Votre résultat */
+
+.page-quiz .quiz-resultat .sur-titre {
+    color: #96703c;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* Message personnalisé */
+
+.page-quiz #message-score {
+    color: #101f31;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+
+/* Note finale */
+
+.page-quiz #note {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: #d9bb8e;
+    border-radius: 10px;
+    padding: 28px;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* Boutons du résultat */
+
+.page-quiz .quiz-resultat .actions {
+    text-align: center;
+}
+
+
+/* ==========================================
+   CORRECTION DETAILLEE
+   ========================================== */
+
+
+.page-quiz #correction {
+    margin-top: 30px;
+    border-top: 1px solid #dce3e6;
+    padding-top: 25px;
+}
+
+
+.page-quiz #correction h3 {
+    color: #101f31;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+
+.page-quiz #correction li {
+    background-color: #f1f4f5;
+    border-left: 3px solid #c7a473;
+    border-radius: 5px;
+    padding: 14px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+
+.page-quiz #correction strong {
+    color: #244b5b;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 600px) {
+
+    .page-quiz .quiz-carte,
+    .page-quiz .quiz-resultat {
+        padding: 20px;
+    }
+
+    .page-quiz .quiz-indicateurs {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-quiz .question legend {
+        font-size: 20px;
+    }
+
+    .page-quiz #message-score {
+        font-size: 26px;
+    }
+
+    .page-quiz #note {
+        font-size: 28px;
+    }
+
+}
+
+
+/* ==========================================================
+   09. CONTACT.HTML - CONTACT
+   ========================================================== */
+
+.contact-infos { background: linear-gradient(to right, #101f31, #244b5b); padding: 27px; color: #ffffff; border-radius: 8px; }
+.contact-infos .categorie { color: #a6e1d7; }
+.contact-formulaire label { font-weight: bold; }
+/* ==========================================
+   PAGE CONTACT
+   ========================================== */
+
+
+/* Organisation des deux colonnes */
+
+.page-contact .contact-disposition {
+    gap: 26px;
+    align-items: stretch;
+}
+
+
+/* ==========================================
+   FORMULAIRE DE CONTACT
+   ========================================== */
+
+
+.page-contact .contact-formulaire {
+    flex: 1.5;
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 5px 20px rgba(16, 31, 49, 0.08);
+}
+
+
+.page-contact .contact-formulaire h2 {
+    color: #101f31;
+    font-size: 29px;
+    margin-bottom: 25px;
+}
+
+
+/* Espacement entre les champs */
+
+.page-contact .champ-contact {
+    margin-bottom: 22px;
+}
+
+
+/* Titres des champs */
+
+.page-contact .champ-contact label {
+    display: block;
+    color: #244b5b;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* Apparence des champs de saisie */
+
+.page-contact #sujet,
+.page-contact #message {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    background-color: #f5f7f8;
+    color: #101f31;
+    border: 1px solid #dce3e6;
+    border-radius: 7px;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+
+/* Changement de style pendant la saisie */
+
+.page-contact #sujet:focus,
+.page-contact #message:focus {
+    background-color: white;
+    border-color: #c7a473;
+    box-shadow: 0 0 8px rgba(199, 164, 115, 0.2);
+}
+
+
+/* Bouton du formulaire */
+
+.page-contact .bouton-contact {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #d9bb8e;
+    color: #101f31;
+    border: 1px solid #c7a473;
+    border-radius: 7px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Effet au passage de la souris */
+
+.page-contact .bouton-contact:hover {
+    background-color: #101f31;
+    color: white;
+    border-color: #101f31;
+}
+
+
+/* Explication sous le formulaire */
+
+.page-contact .contact-remarque {
+    background-color: #edf2f4;
+    color: #536c72;
+    border-left: 3px solid #c7a473;
+    border-radius: 5px;
+    padding: 14px;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+
+/* ==========================================
+   COORDONNEES
+   ========================================== */
+
+
+.page-contact .contact-infos {
+    flex: 1;
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    border-left: 5px solid #c7a473;
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 5px 20px rgba(16, 31, 49, 0.12);
+}
+
+
+/* Titre des coordonnées */
+
+.page-contact .contact-infos h2 {
+    color: white;
+    font-size: 29px;
+    margin-bottom: 18px;
+}
+
+
+/* Ligne décorative dorée */
+
+.page-contact .ligne-contact {
+    width: 45px;
+    height: 3px;
+    background-color: #d9bb8e;
+    margin-bottom: 25px;
+}
+
+
+/* Organisation des coordonnées */
+
+.page-contact .coordonnees-item {
+    border-bottom: 1px solid #59777f;
+    padding: 18px 0;
+}
+
+
+/* Catégories des coordonnées */
+
+.page-contact .coordonnees-item .categorie {
+    color: #d9bb8e;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* Symboles des coordonnées */
+
+.page-contact .symbole-contact {
+    color: #d9bb8e;
+    font-size: 21px;
+    margin-right: 8px;
+}
+
+
+/* Texte et liens */
+
+.page-contact .coordonnees-item p {
+    margin-bottom: 9px;
+}
+
+
+.page-contact .coordonnees-item a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+
+/* Effet sur les liens */
+
+.page-contact .coordonnees-item a:hover {
+    color: #d9bb8e;
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .page-contact .contact-disposition {
+        flex-direction: column;
+    }
+
+    .page-contact .contact-formulaire,
+    .page-contact .contact-infos {
+        padding: 22px;
+    }
+
+}
+
+
+/* ==========================================================
+   10. IIT.HTML - TEMOIGNAGE IIT
+   ========================================================== */
+
+.temoignage { background-color: #ffffff; padding: 36px; border-left: 5px solid #c7a473; border-radius: 6px; }
+.temoignage-citation { font-family: Georgia, serif; color: #173e50; font-size: 47px; line-height: 118%; max-width: 700px; margin-bottom: 25px; }
+.temoignage-texte { max-width: 840px; font-size: 18px; }
+
+@media (max-width: 850px) {
+    .temoignage-citation { font-size: 34px; }
+}
+/* ==========================================
+   PAGE TEMOIGNAGE IIT
+   ========================================== */
+
+
+/* Bloc principal du témoignage */
+
+.page-iit .temoignage {
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-left: 5px solid #c7a473;
+    border-radius: 14px;
+    padding: 30px;
+    gap: 30px;
+    align-items: center;
+    box-shadow: 0 6px 22px rgba(16, 31, 49, 0.08);
+}
+
+
+/* Présentation du témoignage */
+
+.page-iit .texte-iit {
+    flex: 1.5;
+    min-width: 0;
+}
+
+
+.page-iit .texte-iit .categorie {
+    color: #96703c;
+    font-weight: bold;
+}
+
+
+/* Citation principale */
+
+.page-iit .temoignage-citation {
+    color: #101f31;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-top: 18px;
+    margin-bottom: 22px;
+}
+
+
+/* Paragraphes du témoignage */
+
+.page-iit .temoignage-texte {
+    color: #52616c;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   IMAGE DU CAMPUS
+   ========================================== */
+
+
+.page-iit .campus-iit {
+    flex: 1;
+    min-width: 0;
+    background-color: #101f31;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+.page-iit .campus-iit img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 3px solid #c7a473;
+}
+
+
+.page-iit .campus-iit h3 {
+    color: #d9bb8e;
+    font-size: 23px;
+    margin: 20px 18px 10px 18px;
+}
+
+
+.page-iit .campus-iit .credit-photo {
+    color: #e1e8ee;
+    font-size: 12px;
+    padding: 0 18px 18px 18px;
+}
+
+
+.page-iit .campus-iit .credit-photo a {
+    color: white;
+}
+
+
+/* ==========================================
+   VIE UNIVERSITAIRE
+   ========================================== */
+
+
+.page-iit .vie-iit h2 {
+    color: #101f31;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+
+/* Organisation des cartes */
+
+.page-iit .galerie-iit {
+    gap: 22px;
+}
+
+
+/* Cartes des événements */
+
+.page-iit .carte-iit {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #dddcd6;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(16, 31, 49, 0.06);
+}
+
+
+/* Apparence des images */
+
+.page-iit .carte-iit img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 3px solid #c7a473;
+}
+
+
+/* Contenu de chaque carte */
+
+.page-iit .description-iit {
+    padding: 22px;
+}
+
+
+.page-iit .description-iit .categorie {
+    color: #96703c;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+
+.page-iit .description-iit h3 {
+    color: #101f31;
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+
+.page-iit .description-iit p {
+    line-height: 1.7;
+}
+
+
+/* Effet au survol des cartes */
+
+.page-iit .carte-iit:hover {
+    border-color: #c7a473;
+    box-shadow: 0 8px 24px rgba(16, 31, 49, 0.15);
+}
+
+
+/* Sources des images */
+
+.page-iit .description-iit .credit-photo {
+    color: #687780;
+    font-size: 12px;
+    border-top: 1px solid #dce3e6;
+    padding-top: 12px;
+    margin-top: 18px;
+}
+
+
+.page-iit .description-iit .credit-photo a {
+    color: #244b5b;
+}
+
+
+/* ==========================================
+   RESEAUX SOCIAUX ET SITE OFFICIEL
+   ========================================== */
+
+
+.page-iit .reseaux-iit {
+    background: linear-gradient(to right, #101f31, #244b5b);
+    color: white;
+    border-radius: 12px;
+    border-left: 5px solid #c7a473;
+    padding: 30px;
+    text-align: center;
+}
+
+
+.page-iit .reseaux-iit h2 {
+    color: white;
+    margin-bottom: 24px;
+}
+
+
+.page-iit .liens-iit {
+    margin: 0;
+    line-height: 3.5;
+}
+
+
+.page-iit .liens-iit .bouton {
+    display: inline-block;
+    background-color: #d9bb8e;
+    color: #101f31;
+    margin: 5px 7px;
+    border-radius: 6px;
+    padding: 10px 22px;
+    line-height: 1.7;
+}
+
+
+.page-iit .liens-iit .bouton:hover {
+    background-color: white;
+    color: #101f31;
+}
+
+
+/* ==========================================
+   ADAPTATION AUX PETITS ECRANS
+   ========================================== */
+
+
+@media (max-width: 850px) {
+
+    .page-iit .colonnes {
+        flex-direction: column;
+    }
+
+    .page-iit .temoignage {
+        padding: 22px;
+    }
+
+    .page-iit .temoignage-citation {
+        font-size: 32px;
+    }
+
+    .page-iit .campus-iit {
+        width: 100%;
+    }
+
+    .page-iit .reseaux-iit {
+        padding: 22px;
+    }
+
+}
+
+/* ==========================================================
+   RESPONSIVE COMMUN A PLUSIEURS PAGES
+   ========================================================== */
+
+/* 12. Responsive : les colonnes deviennent verticales. */
+@media (max-width: 850px) {
+    .colonnes, nav, .identite, .langues-liste { flex-direction: column; }
+    .identite { gap: 0; }
+    .signature { text-align: left; margin-top: 5px; }
+    nav { gap: 8px; }
+    .nav-groupe { line-height: 2.4; }
+    nav a { padding: 6px 8px; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 26px; }
+    .entete-page { padding: 24px; }
+    .experience-detail, .illustration-video, .stage, .engagement-missions, .engagement-identite, .temoignage { padding: 20px; }
+    .carte, .quiz-carte, .matieres { padding: 18px; }
+
+}
